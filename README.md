@@ -181,45 +181,6 @@ The Power BI report contains four main dashboards:
 * Employment Analysis
 * Comparative Analysis
 
-Screenshots of the dashboard can be added to the repository under an `images` folder.
-
-Example:
-
-```markdown
-![Executive Overview](images/executive-overview.png)
-![Economic Growth Analysis](images/economic-growth.png)
-![Employment Analysis](images/employment-analysis.png)
-![Comparative Analysis](images/comparative-analysis.png)
-```
-
-## Project Files
-
-The repository may include the following files:
-
-```text
-Economic-Growth-and-Employment-Dashboard/
-│
-├── data/
-│   └── WDI_cleaned_data.csv
-│
-├── notebook/
-│   └── capstone_project.ipynb
-│
-├── dashboard/
-│   └── Economic_Growth_Employment_Dashboard.pbix
-│
-├── report/
-│   └── WDI_Economic_Growth_Employment_Final_Report.pdf
-│
-├── images/
-│   ├── executive-overview.png
-│   ├── economic-growth.png
-│   ├── employment-analysis.png
-│   └── comparative-analysis.png
-│
-└── README.md
-```
-
 ## Skills Demonstrated
 
 This project demonstrates the following data analytics skills:
